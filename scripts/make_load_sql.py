@@ -48,6 +48,28 @@ SPECS = {
   SAFE_CAST(p[OFFSET(1)] AS NUMERIC)         AS cpi_all_items,
   SAFE_CAST(p[OFFSET(2)] AS NUMERIC)         AS cad_per_usd,
   SAFE_CAST(p[OFFSET(3)] AS NUMERIC)         AS broad_dollar_index"""),
+    "hotel_performance_monthly": (
+        ["month_date", "market", "occupancy_pct", "occupancy_yoy_pct", "adr_usd", "adr_yoy_pct",
+         "revpar_usd", "revpar_yoy_pct"],
+        DATE_COL + """,
+  p[OFFSET(1)]                               AS market,
+  CAST(p[OFFSET(2)] AS NUMERIC)              AS occupancy_pct,
+  CAST(p[OFFSET(3)] AS NUMERIC)              AS occupancy_yoy_pct,
+  CAST(p[OFFSET(4)] AS NUMERIC)              AS adr_usd,
+  CAST(p[OFFSET(5)] AS NUMERIC)              AS adr_yoy_pct,
+  CAST(p[OFFSET(6)] AS NUMERIC)              AS revpar_usd,
+  CAST(p[OFFSET(7)] AS NUMERIC)              AS revpar_yoy_pct"""),
+    "visitor_profile": (
+        ["year", "district", "pct_us", "pct_canada", "pct_other_intl", "avg_nights",
+         "spend_per_person_usd", "lodging_spend_per_person_usd"],
+        """  CAST(p[OFFSET(0)] AS INT64)                AS year,
+  p[OFFSET(1)]                               AS district,
+  CAST(p[OFFSET(2)] AS NUMERIC)              AS pct_us,
+  CAST(p[OFFSET(3)] AS NUMERIC)              AS pct_canada,
+  CAST(p[OFFSET(4)] AS NUMERIC)              AS pct_other_intl,
+  CAST(p[OFFSET(5)] AS NUMERIC)              AS avg_nights,
+  CAST(p[OFFSET(6)] AS NUMERIC)              AS spend_per_person_usd,
+  CAST(p[OFFSET(7)] AS NUMERIC)              AS lodging_spend_per_person_usd"""),
 }
 
 # County-wide total = sum of the 5 districts (checked equal to the report's own total table)
