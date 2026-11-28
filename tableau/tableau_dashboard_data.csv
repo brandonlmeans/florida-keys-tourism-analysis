@@ -1,0 +1,114 @@
+view,label,sort_order,series,value
+1 Bed tax by fiscal year,FY2016,2016,Nominal $,36738190.0
+1 Bed tax by fiscal year,FY2016,2016,Inflation-adjusted $ (Jun 2026),51176319.0
+1 Bed tax by fiscal year,FY2017,2017,Nominal $,36804818.0
+1 Bed tax by fiscal year,FY2017,2017,Inflation-adjusted $ (Jun 2026),50217838.0
+1 Bed tax by fiscal year,FY2018,2018,Nominal $,32668348.0
+1 Bed tax by fiscal year,FY2018,2018,Inflation-adjusted $ (Jun 2026),43497875.0
+1 Bed tax by fiscal year,FY2019,2019,Nominal $,39976825.0
+1 Bed tax by fiscal year,FY2019,2019,Inflation-adjusted $ (Jun 2026),52294195.0
+1 Bed tax by fiscal year,FY2020,2020,Nominal $,32172652.0
+1 Bed tax by fiscal year,FY2020,2020,Inflation-adjusted $ (Jun 2026),41386730.0
+1 Bed tax by fiscal year,FY2021,2021,Nominal $,56657810.0
+1 Bed tax by fiscal year,FY2021,2021,Inflation-adjusted $ (Jun 2026),70578956.0
+1 Bed tax by fiscal year,FY2022,2022,Nominal $,68984744.0
+1 Bed tax by fiscal year,FY2022,2022,Inflation-adjusted $ (Jun 2026),79915003.0
+1 Bed tax by fiscal year,FY2023,2023,Nominal $,61621052.0
+1 Bed tax by fiscal year,FY2023,2023,Inflation-adjusted $ (Jun 2026),67865332.0
+1 Bed tax by fiscal year,FY2024,2024,Nominal $,61056161.0
+1 Bed tax by fiscal year,FY2024,2024,Inflation-adjusted $ (Jun 2026),65200362.0
+1 Bed tax by fiscal year,FY2025,2025,Nominal $,61539300.0
+1 Bed tax by fiscal year,FY2025,2025,Inflation-adjusted $ (Jun 2026),63998666.0
+2 Bed tax change FY2026 YTD,Islamorada,0,% change vs FY2025 (Oct-Jun),8.8
+2 Bed tax change FY2026 YTD,Florida Keys total,1,% change vs FY2025 (Oct-Jun),2.5
+2 Bed tax change FY2026 YTD,Lower Keys,2,% change vs FY2025 (Oct-Jun),2.3
+2 Bed tax change FY2026 YTD,Key West,3,% change vs FY2025 (Oct-Jun),2.3
+2 Bed tax change FY2026 YTD,Marathon / Middle Keys,4,% change vs FY2025 (Oct-Jun),1.4
+2 Bed tax change FY2026 YTD,Key Largo,5,% change vs FY2025 (Oct-Jun),0.1
+3 Key West arrivals (Jan-Oct),2015,2015,Air,288336.0
+3 Key West arrivals (Jan-Oct),2015,2015,Cruise,568098.0
+3 Key West arrivals (Jan-Oct),2015,2015,Ferry,84503.0
+3 Key West arrivals (Jan-Oct),2016,2016,Air,300411.0
+3 Key West arrivals (Jan-Oct),2016,2016,Cruise,552024.0
+3 Key West arrivals (Jan-Oct),2016,2016,Ferry,80077.0
+3 Key West arrivals (Jan-Oct),2017,2017,Air,313090.0
+3 Key West arrivals (Jan-Oct),2017,2017,Cruise,594849.0
+3 Key West arrivals (Jan-Oct),2017,2017,Ferry,76713.0
+3 Key West arrivals (Jan-Oct),2018,2018,Air,356307.0
+3 Key West arrivals (Jan-Oct),2018,2018,Cruise,705106.0
+3 Key West arrivals (Jan-Oct),2018,2018,Ferry,77033.0
+3 Key West arrivals (Jan-Oct),2019,2019,Air,398349.0
+3 Key West arrivals (Jan-Oct),2019,2019,Cruise,782605.0
+3 Key West arrivals (Jan-Oct),2019,2019,Ferry,81790.0
+3 Key West arrivals (Jan-Oct),2020,2020,Air,246255.0
+3 Key West arrivals (Jan-Oct),2020,2020,Cruise,240228.0
+3 Key West arrivals (Jan-Oct),2020,2020,Ferry,45412.0
+3 Key West arrivals (Jan-Oct),2021,2021,Air,604043.0
+3 Key West arrivals (Jan-Oct),2021,2021,Cruise,0.0
+3 Key West arrivals (Jan-Oct),2021,2021,Ferry,75685.0
+3 Key West arrivals (Jan-Oct),2022,2022,Air,589348.0
+3 Key West arrivals (Jan-Oct),2022,2022,Cruise,205506.0
+3 Key West arrivals (Jan-Oct),2022,2022,Ferry,76682.0
+3 Key West arrivals (Jan-Oct),2023,2023,Air,532465.0
+3 Key West arrivals (Jan-Oct),2023,2023,Cruise,393975.0
+3 Key West arrivals (Jan-Oct),2023,2023,Ferry,68401.0
+3 Key West arrivals (Jan-Oct),2024,2024,Air,582279.0
+3 Key West arrivals (Jan-Oct),2024,2024,Cruise,460894.0
+3 Key West arrivals (Jan-Oct),2024,2024,Ferry,59542.0
+3 Key West arrivals (Jan-Oct),2025,2025,Air,596629.0
+3 Key West arrivals (Jan-Oct),2025,2025,Cruise,521847.0
+3 Key West arrivals (Jan-Oct),2025,2025,Ferry,59731.0
+4 Hotel RevPAR change 2026,Jan 2026,1,Florida Keys,16.4
+4 Hotel RevPAR change 2026,Jan 2026,1,Islamorada,34.9
+4 Hotel RevPAR change 2026,Jan 2026,1,Key Largo,5.0
+4 Hotel RevPAR change 2026,Jan 2026,1,Key West,12.6
+4 Hotel RevPAR change 2026,Jan 2026,1,Marathon,20.7
+4 Hotel RevPAR change 2026,Jan 2026,1,Upper Florida Keys,21.7
+4 Hotel RevPAR change 2026,Feb 2026,2,Florida Keys,10.1
+4 Hotel RevPAR change 2026,Feb 2026,2,Islamorada,23.9
+4 Hotel RevPAR change 2026,Feb 2026,2,Key Largo,0.2
+4 Hotel RevPAR change 2026,Feb 2026,2,Key West,9.1
+4 Hotel RevPAR change 2026,Feb 2026,2,Marathon,10.9
+4 Hotel RevPAR change 2026,Feb 2026,2,Upper Florida Keys,11.3
+4 Hotel RevPAR change 2026,Mar 2026,3,Florida Keys,9.8
+4 Hotel RevPAR change 2026,Mar 2026,3,Islamorada,19.8
+4 Hotel RevPAR change 2026,Mar 2026,3,Key Largo,4.2
+4 Hotel RevPAR change 2026,Mar 2026,3,Key West,9.2
+4 Hotel RevPAR change 2026,Mar 2026,3,Marathon,6.6
+4 Hotel RevPAR change 2026,Mar 2026,3,Upper Florida Keys,10.5
+4 Hotel RevPAR change 2026,Apr 2026,4,Florida Keys,10.2
+4 Hotel RevPAR change 2026,Apr 2026,4,Islamorada,23.4
+4 Hotel RevPAR change 2026,Apr 2026,4,Key Largo,1.8
+4 Hotel RevPAR change 2026,Apr 2026,4,Key West,9.0
+4 Hotel RevPAR change 2026,Apr 2026,4,Marathon,6.5
+4 Hotel RevPAR change 2026,Apr 2026,4,Upper Florida Keys,11.5
+4 Hotel RevPAR change 2026,May 2026,5,Florida Keys,9.7
+4 Hotel RevPAR change 2026,May 2026,5,Islamorada,22.1
+4 Hotel RevPAR change 2026,May 2026,5,Key Largo,4.0
+4 Hotel RevPAR change 2026,May 2026,5,Key West,8.1
+4 Hotel RevPAR change 2026,May 2026,5,Marathon,6.2
+4 Hotel RevPAR change 2026,May 2026,5,Upper Florida Keys,11.6
+4 Hotel RevPAR change 2026,Jun 2026,6,Florida Keys,1.0
+4 Hotel RevPAR change 2026,Jun 2026,6,Islamorada,0.5
+4 Hotel RevPAR change 2026,Jun 2026,6,Key Largo,-7.6
+4 Hotel RevPAR change 2026,Jun 2026,6,Key West,2.1
+4 Hotel RevPAR change 2026,Jun 2026,6,Marathon,3.6
+4 Hotel RevPAR change 2026,Jun 2026,6,Upper Florida Keys,-0.2
+4 Hotel RevPAR change 2026,Jul 2026,7,Florida Keys,9.5
+4 Hotel RevPAR change 2026,Jul 2026,7,Islamorada,19.0
+4 Hotel RevPAR change 2026,Jul 2026,7,Key Largo,2.2
+4 Hotel RevPAR change 2026,Jul 2026,7,Key West,8.0
+4 Hotel RevPAR change 2026,Jul 2026,7,Marathon,11.6
+4 Hotel RevPAR change 2026,Jul 2026,7,Upper Florida Keys,11.0
+4 Hotel RevPAR change 2026,Aug 2026,8,Florida Keys,-2.9
+4 Hotel RevPAR change 2026,Aug 2026,8,Islamorada,6.4
+4 Hotel RevPAR change 2026,Aug 2026,8,Key Largo,-12.4
+4 Hotel RevPAR change 2026,Aug 2026,8,Key West,-3.1
+4 Hotel RevPAR change 2026,Aug 2026,8,Marathon,-3.1
+4 Hotel RevPAR change 2026,Aug 2026,8,Upper Florida Keys,-2.6
+4 Hotel RevPAR change 2026,Sep 2026,9,Florida Keys,26.7
+4 Hotel RevPAR change 2026,Sep 2026,9,Islamorada,42.7
+4 Hotel RevPAR change 2026,Sep 2026,9,Key Largo,17.4
+4 Hotel RevPAR change 2026,Sep 2026,9,Key West,21.0
+4 Hotel RevPAR change 2026,Sep 2026,9,Marathon,40.6
+4 Hotel RevPAR change 2026,Sep 2026,9,Upper Florida Keys,34.1
