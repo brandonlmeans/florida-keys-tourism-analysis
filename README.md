@@ -1,6 +1,6 @@
 # Florida Keys Tourism, 2015–2026: Decline or Shift?
 
-**Author:** Brandon Means · **Tools:** Python (pandas, pdfplumber), SQL (Google BigQuery) · **Audience:** local Keys business owners
+**Author:** Brandon Means · **[Interactive Tableau dashboard](https://public.tableau.com/app/profile/brandon.means/viz/FloridaKeysTourism2015-2026DeclineorShift/FloridaKeysTourism2015-2026DeclineorShift)** · **Tools:** Python (pandas, pdfplumber), SQL (Google BigQuery), Tableau Public · **Audience:** local Keys business owners
 
 ## Business question
 News reports in 2025–26 describe a Florida tourism slowdown driven by inflation and fewer Canadian visitors.
@@ -45,8 +45,8 @@ raw/      source files (PDF, CSV, XLSX)
 clean/    tidy CSVs loaded into BigQuery
 sql/      01 setup · 02 analysis (Q1–Q10) · 03a–e load scripts
 scripts/  Python parsers that build clean/ from raw/
+tableau/  long-format data file behind the Tableau dashboard
 ```
 
 ## Next steps
-- Build a Tableau dashboard for business owners
 - Write recommendations (for example, the Upper Keys' timing and the value of air visitors vs cruise visitors)
