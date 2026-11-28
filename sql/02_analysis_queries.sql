@@ -125,3 +125,45 @@ FROM `keys-tourism-portfolio.keys_tourism.bed_tax_monthly`
 WHERE district_code != 'ALL'
 GROUP BY fiscal_year, district_name
 ORDER BY fiscal_year, share_pct DESC;
+
+
+-- Q8. Hotels, Jan–Sep 2026: average monthly year-over-year change by market (STR data)
+SELECT
+  market,
+  ROUND(AVG(occupancy_pct), 1)      AS avg_occupancy_pct,
+  ROUND(AVG(occupancy_yoy_pct), 1)  AS avg_occupancy_yoy_pct,
+  ROUND(AVG(adr_usd), 0)            AS avg_daily_rate_usd,
+  ROUND(AVG(adr_yoy_pct), 1)        AS avg_adr_yoy_pct,
+  ROUND(AVG(revpar_yoy_pct), 1)     AS avg_revpar_yoy_pct,
+  COUNTIF(occupancy_yoy_pct < 0)    AS months_occupancy_fell
+FROM `keys-tourism-portfolio.keys_tourism.hotel_performance_monthly`
+GROUP BY market
+ORDER BY avg_revpar_yoy_pct DESC;
+
+
+-- Q9. Key Largo vs Islamorada, month by month: occupancy change and room-rate change
+SELECT
+  month_date,
+  MAX(IF(market = 'Key Largo', occupancy_yoy_pct, NULL))  AS key_largo_occ_yoy,
+  MAX(IF(market = 'Islamorada', occupancy_yoy_pct, NULL)) AS islamorada_occ_yoy,
+  MAX(IF(market = 'Key Largo', adr_yoy_pct, NULL))        AS key_largo_adr_yoy,
+  MAX(IF(market = 'Islamorada', adr_yoy_pct, NULL))       AS islamorada_adr_yoy
+FROM `keys-tourism-portfolio.keys_tourism.hotel_performance_monthly`
+GROUP BY month_date
+ORDER BY month_date;
+
+
+-- Q10. Visitor profile 2024 vs 2025: length of stay and per-person spending by district
+--      Note: the Islamorada and Key Largo reports reuse the Keys-wide 2024 origin mix
+--      (81.9% US) as their 2024 baseline, so origin changes for those districts are not compared.
+SELECT
+  district,
+  MAX(IF(year = 2024, avg_nights, NULL))           AS nights_2024,
+  MAX(IF(year = 2025, avg_nights, NULL))           AS nights_2025,
+  MAX(IF(year = 2024, spend_per_person_usd, NULL)) AS spend_2024,
+  MAX(IF(year = 2025, spend_per_person_usd, NULL)) AS spend_2025,
+  ROUND(SAFE_DIVIDE(MAX(IF(year = 2025, spend_per_person_usd, NULL)),
+                    MAX(IF(year = 2024, spend_per_person_usd, NULL))) * 100 - 100, 1) AS spend_pct_change
+FROM `keys-tourism-portfolio.keys_tourism.visitor_profile`
+GROUP BY district
+ORDER BY spend_pct_change;
