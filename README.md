@@ -48,5 +48,19 @@ scripts/  Python parsers that build clean/ from raw/
 tableau/  long-format data file behind the Tableau dashboard
 ```
 
+## Recommendations for Keys business owners
+1. **Market to visitors who fly in, not cruise passengers.** Key West's overnight spending moves almost in step with air arrivals (correlation 0.94) and barely with cruise passengers (0.11). Air travel now brings in more visitors than cruise ships. Ad budgets, partnerships and package deals should target the fly-in, overnight guest.
+2. **Key Largo: compete on value and length of stay, not price.** Key Largo hotels lost occupancy in 5 of 9 months in 2026 while still raising rates. Visitors there stay about 2 nights, and spending per person fell 18%. Midweek deals, 3-night packages and dive or fishing bundles fill rooms better than higher prices. Islamorada shows the opposite pattern, with rates and occupancy both up about 10%.
+3. **Plan for shorter, cheaper trips.** Keys-wide, per-person trip spending fell 19% and stays shortened from 5.6 to 4.2 nights. Businesses should earn more per visit through bundles, add-ons and easy last-minute booking, rather than counting on longer stays.
+4. **Treat growth as flat once inflation is removed.** Bed tax is up 2.5% in dollars this year but about flat after inflation, and FY2025 was about 20% below the FY2022 peak after inflation. Budget and hire as if demand is steady, not growing. Watch for price pushback: August 2026 saw both occupancy and rates fall.
+5. **Don't build plans around Canadian visitors.** Canadians are about 3% of Keys visitors, and the strong-dollar link to Keys spending is weak. Domestic visitors (about 82% of Keys visitors) matter far more.
+
+## Limitations
+- FY2026 bed tax runs only through June, so year-to-date figures compare Oct–Jun of each year.
+- Hotel data covers Jan–Sep 2026. Changes versus 2025 are the reports' own year-over-year figures, and averages are simple averages of the monthly changes.
+- Visitor profiles are survey-based (Rockport Analytics). The Islamorada and Key Largo reports reuse the Keys-wide 2024 origin mix.
+- Correlations show what moves together, not what causes what.
+
 ## Next steps
-- Write recommendations (for example, the Upper Keys' timing and the value of air visitors vs cruise visitors)
+- Project 2 (Python): restaurant sales and staffing analysis
+- Project 3 (R): hotel booking cancellations
